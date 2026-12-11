@@ -1,0 +1,38 @@
+{
+  "name": "@shelamkoff/rector-plugin-raw",
+  "version": "2.0.1",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_LICENSES.txt"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shelamkoff/rector-plugin-raw.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "description": "Rector raw editing plugin",
+  "exports": {
+    ".": {
+      "types": "./src/plugins/raw/index.d.ts",
+      "import": "./src/plugins/raw/index.js"
+    },
+    "./styles.css": "./src/styles/plugins/raw.css"
+  },
+  "dependencies": {
+    "@shelamkoff/rector-model": "2.0.1",
+    "dompurify": "3.4.17"
+  }
+}
